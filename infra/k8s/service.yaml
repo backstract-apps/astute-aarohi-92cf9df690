@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: astute-aarohi-92cf9df690-srv
+spec:
+  selector:
+    app: astute-aarohi-92cf9df690
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
